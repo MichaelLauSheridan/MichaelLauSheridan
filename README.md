@@ -1,77 +1,84 @@
-# Hi, I'm Michael Lau
+<!--
+  This file is my GitHub profile page. GitHub shows it at the top of
+  github.com/MichaelLauSheridan because the repo has the same name as my username.
 
-I'm a Computer Science student specializing in Data Analytics at Sheridan College. I'm interested in data analytics, backend development, machine learning, and AI systems.
+  Colours used everywhere (synthwave palette):
+    pink   FF2BD6
+    purple 9D4EDD
+    cyan   00F0FF
+    night  0D0221  (dark background)
 
-## What I'm Working On
+  Lines starting with <!-- like this one are comments. GitHub hides them.
+-->
 
-- Building backend applications with ASP.NET Core, Spring Boot, SQL, and REST APIs
-- Developing data workflows using Python, Apache Spark, and Spark SQL
-- Exploring machine learning, model evaluation, and fairness in AI
-- Improving my software engineering fundamentals through projects and co-op applications
+<!-- BANNER: an animated wave with my name, drawn by capsule-render.
+     To change the words, edit text= and desc= in the link (%20 means a space). -->
+<p align="center">
+  <img width="100%" alt="Michael Lau" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0221,50:240046,100:FF2BD6&height=190&section=header&text=Michael%20Lau&fontSize=64&fontColor=00F0FF&fontAlignY=36&animation=twinkling&desc=Data%20%C2%B7%20Stories%20%C2%B7%20Puzzles%20%C2%B7%20Toronto&descSize=18&descAlignY=58" />
+</p>
 
-## Featured Projects
+<!-- TYPING TEXT: rotates through the lines after "lines=".
+     Lines are split by ; and + means a space. -->
+<p align="center">
+  <img alt="Typing intro" src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=22&duration=2800&pause=900&color=FF2BD6&center=true&vCenter=true&width=620&lines=CS+(Data+Analytics)+student+%40+Sheridan;Turning+messy+data+into+stories;Sheridan+Datathon+2026+winner;Building+a+robot+bartender+named+Jarvis;Judo+%2B+synthwave+%2B+puzzles" />
+</p>
 
-### 🏆 [When Life Gives You Tangerines](https://github.com/minhlongvu2004/When-Life-Gives-You-Tangerines/tree/dev-long-theme-fit)
+<!-- BADGES: small buttons that link out. -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/michael-lau-a29aa2352/"><img height="28" alt="LinkedIn" src="https://skillicons.dev/icons?i=linkedin" /></a>
+  &nbsp;
+  <img height="28" alt="Databricks Fundamentals accredited" src="https://img.shields.io/badge/Databricks-Fundamentals%20accredited-9D4EDD?style=for-the-badge&logo=databricks&logoColor=white&labelColor=0D0221" />
+</p>
 
-**Winner, "Resilience Rewired" (Tangerine Track), Sheridan Datathon 2026** · 30 teams, ~275 participants · Team of 4, Lead Presenter · [Devpost](https://devpost.com/software/when-life-gives-you-tangerines)
+## 👋 Hey, I'm Michael
 
-Financial resilience engine built on real anonymized bank data (4,500 accounts). Pick any customer to see their income, costs, savings buffer and months of runway, hit them with a shock (job loss with EI, rent increase, surprise repair, or a plain-English "twist card"), and get an emergency-fund plan and backup plan built from their own numbers.
+I'm a Computer Science (Data Analytics) student at Sheridan College in Toronto, and I'm really into data science, especially taking a pile of numbers and turning it into a story people actually get. I'm also the Technology Lead at TechBiz, a Sheridan club. And I really like solving puzzles.
 
-**Key finding:** the more customers earned, the fewer months they could survive. The top-earning fifth kept 1.8 months of spending in the bank versus 8.9 for the lowest-earning fifth, and under the real 2026 EI cap, 99% of top earners couldn't last 6 months.
+<!-- GIF: an original animation made for this page, stored in the assets folder. -->
+<p align="center">
+  <img width="420" alt="Neon synthwave sun setting over a moving grid" src="assets/synthwave-sunset.gif" />
+</p>
 
-**Stack:** PostgreSQL (Tiger Data) · Python/Pandas · Next.js · React · TypeScript · Gemini API · Railway
+## 🛠️ What I build with
 
-**Focus:** loading 1.06M bank transactions into PostgreSQL and computing the judges' metrics in SQL, serving them through Next.js API routes, verifying the SQL against the TypeScript engine on 36,000 test cases, using an LLM only for wording (every number comes from the engine), and pitching live to judges.
+<!-- TECH STACK ICONS from skillicons.dev. Add or remove names after "i=".
+     Full list of names: https://github.com/tandpfun/skill-icons#icons-list -->
+<p align="center">
+  <img alt="Python, C#, Java, JavaScript, TypeScript, HTML, CSS, .NET, Spring, FastAPI, SQLite, MySQL, PostgreSQL, React, Next.js, Git, GitHub, Postman" src="https://skillicons.dev/icons?i=py,cs,java,js,ts,html,css,dotnet,spring,fastapi,sqlite,mysql,postgres,react,nextjs,git,github,postman&perline=9&theme=dark" />
+</p>
 
----
+## 🏆 Wins
 
-### [Blog API Platform](https://github.com/MichaelLauSheridan/BlogAPI)
+<!-- One bullet per win. Format: emoji, bold event name, then links. -->
+- 🍊 **Sheridan Datathon 2026, Tangerine track winner** with [When Life Gives You Tangerines](https://github.com/minhlongvu2004/When-Life-Gives-You-Tangerines/tree/dev-long-theme-fit) ([Devpost](https://devpost.com/software/when-life-gives-you-tangerines)). A financial resilience engine on real anonymized bank data from 4,500 accounts: pick a customer, hit them with a shock like a job loss, and get an emergency-fund plan built from their own numbers. I was lead presenter on a team of 4.
+- 🧭 **Nova Design Hackathon, Sheridan EDGE Prize** with SpaceSense, an app concept that helps students find a study space that fits them by showing noise, lighting and crowds before they get there, using crowdsourced tips and phone sensors.
 
-RESTful blog API built with ASP.NET Core, Entity Framework Core, SQLite, and layered architecture.
+## 🚀 Featured projects
 
-**Focus:** backend API development, CRUD operations, DTOs, repository interfaces, database persistence, and API testing with Postman.
+<!-- To add a project, copy one row. Columns are split by | -->
+| Project | What it does | Built with |
+|---|---|---|
+| [JobApp](https://github.com/MichaelLauSheridan/jobapp) | Watches 84 career boards, ranks internship postings against my profile and drafts tailored resumes that can only use facts I wrote down. It never clicks Submit. | Python, FastAPI, SQLite, Playwright, Claude API |
+| [Jarvis, More Alcohol](https://github.com/MichaelLauSheridan/jarvis-more-alcohol) | A voice-activated robot bartender. Say the line and the lights strobe, the music starts and Jarvis answers like a British butler. Phase 2 adds real LED party lights. | Python, wake word + speech-to-text, Claude API |
+| [Databricks Entity Lookup](https://github.com/MichaelLauSheridan/databricks-entity-lookup) | Messy company, people and filing data cleaned through a bronze, silver and gold pipeline on Databricks, with data-quality checks at each step. | Python, SQL, Databricks |
+| [Identity Management API](https://github.com/MichaelLauSheridan/IdentityManagement) | Sign-up, login and JWT-protected endpoints with password management. | C#, ASP.NET Core Identity, EF Core, SQLite |
 
----
+## 🎹 Fun facts
 
-### [Identity Management API](https://github.com/MichaelLauSheridan/IdentityManagement)
+- 🥋 I do judo.
+- 🌆 I love synthwave, which is why this page looks like 1985.
+- 🤖 I'm building Jarvis, a robot bartender that pours when you say "Jarvis, more alcohol" (it pours water while I test it).
 
-JWT authentication API built with ASP.NET Core Identity, Entity Framework Core, SQLite, and layered architecture.
+## 👾 Pac-Man vs. my contributions
 
-**Focus:** user registration, login, JWT authentication, protected endpoints, password management, and account deletion.
+<!-- PAC-MAN GRAPH: the workflow in .github/workflows/pacman.yml redraws these
+     images every day and saves them to the "output" branch.
+     <picture> picks the dark or light version to match the viewer's GitHub theme. -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MichaelLauSheridan/MichaelLauSheridan/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MichaelLauSheridan/MichaelLauSheridan/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man eating my GitHub contribution graph" src="https://raw.githubusercontent.com/MichaelLauSheridan/MichaelLauSheridan/output/pacman-contribution-graph.svg">
+</picture>
 
----
-
-### [Movie Database App](https://github.com/MichaelLauSheridan/MovieDatabaseApp)
-
-Spring Boot web application for managing a movie database with CRUD, search, validation, Thymeleaf, JPA, and MySQL.
-
-**Focus:** Java web development, MVC structure, form handling, database persistence, search functionality, and server-rendered pages.
-
----
-
-### Real-Time Data Pipeline with Apache Spark
-
-Data-processing workflow using Apache Spark, Spark SQL, Structured Streaming, and Python.
-
-**Focus:** data cleaning, streaming workflows, automated metric recalculation, and large-scale data processing.
-
----
-
-### Diabetes Prediction Analysis
-
-Machine learning project using Python, Pandas, and Scikit-learn.
-
-**Focus:** preprocessing, feature engineering, model comparison, and evaluation using accuracy, precision, recall, and F1-score.
-
-## Technical Skills
-
-**Languages:** Python, C#, Java, SQL, R, JavaScript  
-**Backend:** ASP.NET Core, Spring Boot, Entity Framework Core, REST APIs  
-**Data/ML:** Pandas, Scikit-learn, PyTorch, Apache Spark, Spark SQL  
-**Databases:** SQL Server, SQLite, MySQL, MongoDB  
-**Tools:** Git, GitHub, Linux, Postman, Visual Studio, Azure Data Studio, IntelliJ IDEA
-
-## Connect
-
-- LinkedIn: https://www.linkedin.com/in/michael-lau-a29aa2352/
-- Email: michael.zl.lau@gmail.com
+<!-- FOOTER: the same wave as the banner, flipped to the bottom. -->
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:FF2BD6,50:9D4EDD,100:0D0221&height=110&section=footer" />
